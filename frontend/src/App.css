@@ -1,0 +1,366 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  color: #ffd700;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  font-style: italic;
+}
+
+.main-container {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.control-panel {
+  background: rgba(20, 20, 35, 0.9);
+  border-radius: 15px;
+  padding: 25px;
+  border: 1px solid #ffd700;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+
+.section {
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section h3 {
+  color: #ffd700;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 2px solid #ffd700;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffd700;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ffd700 0%, #b8860b 100%);
+  color: #000;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+}
+
+.btn-hint {
+  background: linear-gradient(135deg, #4169e1 0%, #1e3a8a 100%);
+  color: white;
+  font-size: 1.1rem;
+  padding: 15px;
+}
+
+.btn-hint:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(65, 105, 225, 0.4);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.numpad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.num-btn {
+  padding: 15px;
+  border: 2px solid #ffd700;
+  background: rgba(255, 215, 0, 0.1);
+  color: #ffd700;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.num-btn:hover:not(:disabled) {
+  background: #ffd700;
+  color: #000;
+  transform: scale(1.05);
+}
+
+.num-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.num-btn-clear {
+  grid-column: span 3;
+  background: rgba(255, 0, 0, 0.2);
+  border-color: #ff4444;
+  color: #ff4444;
+}
+
+.num-btn-clear:hover:not(:disabled) {
+  background: #ff4444;
+  color: white;
+}
+
+.student-model {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  background: rgba(255, 215, 0, 0.1);
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #ddd;
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.kc-tracking h4 {
+  margin-bottom: 10px;
+  color: #ffd700;
+  font-size: 0.95rem;
+}
+
+.kc-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.kc-name {
+  width: 100px;
+  font-size: 0.85rem;
+  color: #e0e0e0;
+  text-transform: capitalize;
+}
+
+.kc-bar {
+  flex: 1;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.kc-progress {
+  height: 100%;
+  background: linear-gradient(90deg, #ffd700, #4169e1);
+  transition: width 0.5s ease;
+}
+
+.kc-score {
+  width: 35px;
+  text-align: right;
+  font-weight: bold;
+  color: #ffd700;
+  font-size: 0.9rem;
+}
+
+.grid-container {
+  background: rgba(20, 20, 35, 0.9);
+  border-radius: 15px;
+  padding: 30px;
+  border: 1px solid #ffd700;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+  position: relative;
+}
+
+.sudoku-grid {
+  display: grid;
+  grid-template-columns: repeat(9, 60px);
+  grid-template-rows: repeat(9, 60px);
+  gap: 0;
+  border: 3px solid #ffd700;
+  margin: 0 auto;
+  width: fit-content;
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #fff;
+}
+
+.cell:hover:not(.cell-given) {
+  background: rgba(255, 215, 0, 0.2);
+}
+
+.cell-given {
+  background: rgba(255, 215, 0, 0.15);
+  color: #ffd700;
+  cursor: default;
+}
+
+.cell-filled {
+  color: #6ba6ff;
+}
+
+.cell-selected {
+  background: rgba(255, 215, 0, 0.4) !important;
+  box-shadow: inset 0 0 0 3px #ffd700;
+}
+
+.cell-conflict {
+  background: rgba(255, 0, 0, 0.3) !important;
+  color: #ff4444 !important;
+  animation: shake 0.5s;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.border-right-thick {
+  border-right: 3px solid #ffd700 !important;
+}
+
+.border-bottom-thick {
+  border-bottom: 3px solid #ffd700 !important;
+}
+
+.game-complete-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  z-index: 10;
+}
+
+.game-complete-message {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  border: 3px solid #ffd700;
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.5);
+}
+
+.game-complete-message h2 {
+  color: #ffd700;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.game-complete-message p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  color: #e0e0e0;
+}
+
+@media (max-width: 1024px) {
+  .main-container {
+    grid-template-columns: 1fr;
+  }
+
+  .sudoku-grid {
+    grid-template-columns: repeat(9, 45px);
+    grid-template-rows: repeat(9, 45px);
+  }
+
+  .cell {
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+  }
+}
+
+/* Avatar au-dessus de la grille */
+.grid-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.avatar-container {
+  width: 100%;
+  margin-bottom: 20px;
+}
